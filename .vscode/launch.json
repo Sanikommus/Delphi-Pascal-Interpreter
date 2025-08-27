@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Debug Delphi Interpreter",
+            "request": "launch",
+            "mainClass": "Main",
+            "args": ["test/test2.pas"],
+            "classpath": [
+                "${workspaceFolder}/src",
+                "/usr/local/lib/antlr-4.13.2-complete.jar"
+            ]
+        }
+    ]
+}
